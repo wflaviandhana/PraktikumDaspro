@@ -1,6 +1,6 @@
 package Jobsheet11;
 
-public class UbahNama {
+public class ubahnama {
     public static void ubahNama(String nama) {
         nama = "Tamu";
         System.out.println("Di dalam fungsi: " + nama);
