@@ -12,7 +12,7 @@ public class RekapLaundry8 {
             }
         }
     }
-
+//
     static void tampilData(int[][] data, String[] layanan, int[] harga) {
         System.out.printf("%-14s %-10s", "Layanan", "Harga/kg");
         for (int j = 0; j < data[0].length; j++) {
