@@ -3,7 +3,7 @@ package Jobsheet11;
 import java.util.Scanner;
 
 // Modifikasi 3(b): jumlah layanan, jumlah hari, nama layanan, dan harga dibaca dari input
-public class RekapLaundry8 {
+public class rekapLaundry8 {
     static void inputData(int[][] data, String[] layanan, Scanner sc) {
         for (int i = 0; i < data.length; i++) {
             for (int j = 0; j < data[i].length; j++) {
