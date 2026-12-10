@@ -96,3 +96,5 @@ public class Kafe8 {
         sc.close();
     }
 }
+
+//sc setelah modifikasi percobaan 123
