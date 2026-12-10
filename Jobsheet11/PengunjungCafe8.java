@@ -9,7 +9,7 @@ public class PengunjungCafe8 {
         }
     }
 
-    // Pertanyaan 3: nomor meja + varargs (varargs harus di posisi terakhir)
+    // Pertanyaan 3: nomor meja + varargs 
     static void daftarPengunjung(int nomorMeja, String... namaPengunjung) {
         System.out.println("Meja nomor " + nomorMeja + " - Daftar Nama Pengunjung:");
         for (String nama : namaPengunjung) {
